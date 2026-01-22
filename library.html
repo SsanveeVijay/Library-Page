@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Library - Book Display</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        #library-name {
+            color: #1a3a52;
+            background-color: #e8f4f8;
+            font-family: Georgia, serif;
+            font-size: 36px;
+            text-align: center;
+            text-transform: uppercase;
+            line-height: 1.8;
+            padding: 20px;
+            margin-bottom: 10px;
+        }
+
+        .section-name {
+            color: #2c5f7d;
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+            text-transform: capitalize;
+            line-height: 1.5;
+            display: block;
+            padding: 10px;
+        }
+
+        .book-details {
+            color: #333333;
+            background-color: #f9f9f9;
+            padding: 25px;
+            margin: 20px auto;
+            display: flex;
+            align-items: flex-start;
+            border: 2px solid #c5c5c5;
+        }
+
+        .book-image {
+            width: 180px;
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .book-info {
+            margin-left: 20px;
+        }
+
+        #author-name {
+            font-style: italic;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-decoration: underline;
+            font-size: 16px;
+            color: #8b4513;
+            background-color: #fff8dc;
+            padding: 5px 10px;
+        }
+
+        #edition-info {
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: #4a4a4a;
+            background-color: #fffacd;
+            padding: 5px 10px;
+            margin-left: 10px;
+        }
+
+        #library-footer {
+            font-family: Verdana, sans-serif;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="library-name" style="background-color: #C0D7C7;">
+        Central College Library
+        <span class="section-name">Literature Section</span>
+    </div>
+
+    <div class="book-details">
+        <div class="book-image">
+            <img src="pride.jpg" style="width:160px">
+        </div>
+        <div class="book-info">
+            <p><strong>Title:</strong> Pride and Prejudice</p>
+            <p><strong>Author:</strong> <span id="author-name">Jane Austen</span></p>
+            <p><strong>Edition:</strong> <span id="edition-info">Penguin Classics Edition</span></p>
+            <p><strong>ISBN:</strong> 978-0141439518</p>
+            <p><strong>Publisher:</strong> Penguin Classics</p>
+            <p><strong>Year:</strong> 1813</p>
+        </div>
+    </div>
+
+    <div class="availability-box">Availability Status: Available</div>
+
+    <div class="book-details">
+        <div class="book-image">
+            <img src="wuthering.jpg" style="width:160px">
+        </div>
+        <div class="book-info">
+            <p><strong>Title:</strong> Wuthering Heights</p>
+            <p><strong>Author:</strong> <span id="author-name">Emily Brontë</span></p>
+            <p><strong>Edition:</strong> <span id="edition-info">Penguin Classics Edition</span></p>
+            <p><strong>ISBN:</strong> 978-0141439556</p>
+            <p><strong>Publisher:</strong> Penguin Classics</p>
+            <p><strong>Year:</strong> 1847</p>
+
+        </div>
+    </div>
+
+    <div class="availability-box">Availability Status: Available</div>
+
+    <div class="book-details">
+        <div class="book-image">
+            <img src="mockingbird.jpg" style="width:160px">
+        </div>
+        <div class="book-info">
+            <p><strong>Title:</strong> To Kill a Mockingbird</p>
+            <p><strong>Author:</strong> <span id="author-name">Harper Lee</span></p>
+            <p><strong>Edition:</strong> <span id="edition-info">50th Anniversary Edition</span></p>
+            <p><strong>ISBN:</strong> 978-0061120084</p>
+            <p><strong>Publisher:</strong> Harper Perennial Modern Classics</p>
+            <p><strong>Year:</strong> 1960</p>
+        </div>
+    </div>
+
+    <div class="availability-box">Availability Status: Issued</div>
+
+    <div id="library-footer" style="text-decoration: none;">
+        <h4>Library Contact Information</h4>
+        <p>Email: library@centralcollege.edu</p>
+        <p>Phone: +1 (555) 123-4567</p>
+        <p><strong>Working Hours:</strong> Monday - Friday: 8:00 AM - 8:00 PM</p>
+    </div>
+
+</body>
+</html>
